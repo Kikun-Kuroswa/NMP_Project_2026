@@ -1,0 +1,17 @@
+com.example.nmp_project_2026
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id fragmentContainerView
+id main
+layout activity_main
+layout fragment_login
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string hello_blank_fragment
+style Base_Theme_NMP_Project_2026
+style Theme_NMP_Project_2026
+xml backup_rules
+xml data_extraction_rules

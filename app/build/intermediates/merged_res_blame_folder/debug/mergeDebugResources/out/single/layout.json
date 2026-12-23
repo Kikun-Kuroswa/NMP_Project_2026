@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.nmp_project_2026.app-mergeDebugResources-49:/layout/fragment_login.xml",
+        "source": "com.example.nmp_project_2026.app-main-52:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.example.nmp_project_2026.app-mergeDebugResources-49:/layout/activity_main.xml",
+        "source": "com.example.nmp_project_2026.app-main-52:/layout/activity_main.xml"
+    }
+]
