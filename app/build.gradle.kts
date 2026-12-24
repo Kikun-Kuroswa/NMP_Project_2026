@@ -45,6 +45,7 @@ dependencies {
     implementation(libs.androidx.activity.ktx)
     implementation("androidx.fragment:fragment-ktx:1.9.1")
     implementation(libs.androidx.constraintlayout)
+    implementation(libs.androidx.fragment)
     implementation(libs.material)
 
     // Lifecycle (ViewModel & LiveData)
