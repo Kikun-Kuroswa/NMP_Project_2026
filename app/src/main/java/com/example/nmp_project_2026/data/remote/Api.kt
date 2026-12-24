@@ -14,7 +14,7 @@ class Api : Application() {
         val moshi = Moshi.Builder().add(KotlinJsonAdapterFactory()).build()
         val retrofit = Retrofit.Builder().addConverterFactory(
             MoshiConverterFactory.create(moshi)
-        ).baseUrl("http://192.168.0.17:3001/").build()
+        ).baseUrl("http://192.168.0.17:3001/").build() // base urlnya nantik sesuaiin sama
 
         val retrofitService = retrofit.create(Endpoints::class.java)
 
