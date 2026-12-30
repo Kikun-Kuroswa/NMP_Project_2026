@@ -46,6 +46,10 @@ module.exports = (sequelize, DataTypes) => {
         type: DataTypes.DECIMAL(2, 0),
         allowNull: false,
       },
+      category: {
+        type: DataTypes.STRING(100),
+        allowNull: false,
+      },
       is_active: {
         type: DataTypes.BOOLEAN,
         allowNull: false,

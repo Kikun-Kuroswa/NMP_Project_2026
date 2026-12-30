@@ -50,6 +50,7 @@ CREATE TABLE `appliances` (
   `power_watt` decimal(10,2) NOT NULL,
   `unit_quantity` int unsigned NOT NULL DEFAULT '1',
   `usage_per_hour` decimal(2,0) NOT NULL,
+  `category` varchar(100) NOT NULL,
   `is_active` tinyint(1) NOT NULL DEFAULT '1',
   `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
@@ -60,16 +61,16 @@ CREATE TABLE `appliances` (
 
 /*Data for the table `appliances` */
 
-insert  into `appliances`(`id`,`user_id`,`name`,`power_watt`,`unit_quantity`,`usage_per_hour`,`is_active`,`created_at`,`updated_at`) values 
-(1,1,'Kipas Angin',45.00,1,8,1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
-(2,1,'Lampu LED',10.00,4,6,1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
-(3,1,'Televisi',100.00,1,5,1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
-(4,2,'Kulkas',150.00,1,24,1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
-(5,2,'Rice Cooker',300.00,1,2,1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
-(6,2,'Laptop',65.00,1,7,1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
-(7,3,'AC',800.00,1,8,1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
-(8,3,'Mesin Cuci',400.00,1,1,1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
-(9,3,'Lampu LED',12.00,5,6,1,'2026-12-23 16:57:10','2026-12-23 16:57:10');
+insert  into `appliances`(`id`,`user_id`,`name`,`power_watt`,`unit_quantity`,`usage_per_hour`,`category`,`is_active`,`created_at`,`updated_at`) values 
+(1,1,'Kipas Angin',45.00,1,8,'Ruang',1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
+(2,1,'Lampu LED',10.00,4,6,'Ruang',1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
+(3,1,'Televisi',100.00,1,5,'Ruang',1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
+(4,2,'Kulkas',150.00,1,24,'Dapur',1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
+(5,2,'Rice Cooker',300.00,1,2,'Dapur',1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
+(6,2,'Laptop',65.00,1,7,'Lainnya',1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
+(7,3,'AC',800.00,1,8,'Ruang',1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
+(8,3,'Mesin Cuci',400.00,1,1,'Lainnya',1,'2026-12-23 16:57:10','2026-12-23 16:57:10'),
+(9,3,'Lampu LED',12.00,5,6,'Ruang',1,'2026-12-23 16:57:10','2026-12-23 16:57:10');
 
 /*Table structure for table `saving_simulations` */
 
