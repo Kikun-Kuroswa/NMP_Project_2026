@@ -13,11 +13,18 @@ class Appliance(
     val power_watt: Double,
     val unit_quantity: Int,
     val usage_per_hour: Double,
+    val category: String,
     val is_active: Boolean, // See note below if your API returns true/false
 ) : Parcelable {
 }
 
 @JsonClass(generateAdapter = true)
-data class ApplianceListResponse(
-    val data: List<Appliance> = emptyList()
+data class CreateApplianceRequest(
+    val user_id: Long,
+    val name: String,
+    val power_watt: Double,
+    val unit_quantity: Int,
+    val usage_per_hour: Double,
+    val category: String,
+    val is_active: Boolean = true
 )
